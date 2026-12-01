@@ -7,7 +7,7 @@ hasilnya di layar OLED: "AMAN" bila nilai analog di bawah ambang,
 peringatan.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/LpbbrZWNl14
 
 ## Kejujuran soal batasan
 
